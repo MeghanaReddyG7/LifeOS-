@@ -1,0 +1,6 @@
+{
+  "name": "LifeOS",
+  "description": "Your Personal Operating System for Life. Integrated dashboard for Career & Learning, Wellness, Finance, Future Predictions, and Scenario Simulations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
